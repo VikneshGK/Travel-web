@@ -1,0 +1,457 @@
+<html>
+    <head>
+        <title>Service</title>
+        <style>
+            *{
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                text-decoration: none;
+                border: none;
+                outline: none;
+                scroll-behavior: smooth;
+            }
+            :root{
+                --bg1: rgb(255, 242, 0);
+                --bg2:rgba(255, 255, 255, 0.842);
+                --bg3: rgb(166, 255, 0);
+            }
+           
+            
+            .logo{
+                margin-left: 10px;  
+                padding-top: 15px;          
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+                font-size: 22px;
+                color: var(--bg3);
+                cursor: pointer;
+                transition: 0.5s ease;
+            }
+            .logo:hover{
+                transform: scale(1.1);
+            }
+            .head {
+                width: 100%;
+                height: 60px;
+                
+                background-color: rgba(0, 0, 0, 0.753);
+            }
+            .head nav{
+                position: relative;
+                height: 50px;                
+                display: flex;
+                              
+
+            }  
+            .anch a{
+                padding-left: 50px;
+               
+                
+            }
+            .anch { 
+                margin-left: 750px;
+                margin-top: 15px;
+            
+            text-align: center;
+            
+                
+            }         
+            .head nav a {
+               
+                font-size: 22px;
+                color: var(--bg2);
+                font-weight: bold;
+                position: relative;
+                z-index: 1;
+            }
+            .head nav span{
+                position: absolute;
+                background: rgba(191, 252, 78, 0.652);
+                right: 420px;
+                width: 70px;
+                height: 40px;
+                transition: 1s ease;
+                border-radius: 5px;
+
+            }
+            .head nav a:nth-child(1):hover~span {
+                right: 420;
+            }
+            .head nav a:nth-child(2):hover~span {
+                right: 310px;
+               
+            }
+             nav a:nth-child(3):hover~span {
+                right: 190px;
+                width: 80px;
+            }
+             nav a:nth-child(4):hover~span {
+                right: 60px;
+                width: 90px;
+            }
+
+            .content{
+                padding: 40px 0 0px 0px;
+                display: flex;
+                justify-content: space-evenly;
+                background: rgba(0, 0, 0, 0.57)url(asset/gl.jpg);
+                background-blend-mode: darken;                
+                height:700px ;
+            }
+            .card{
+                
+                height: 500px;
+                width: 250px;
+                transition: 1.5s ease;
+                box-shadow: 0px 5px 8px 1px ;
+                border-radius: 10px;
+                background-color: rgba(72, 71, 71, 0.453);
+                               
+            }
+            .card:hover{
+                transform: scale(1.1);
+            }
+            .img1 img{
+                height: 250px;
+                width: 250px;
+                border-radius: 10px;
+            }
+            .content1{
+                text-align: center;
+                color: rgba(199, 199, 199, 0.805);
+                
+               
+            }
+            .h2{
+                font-size: large;
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                padding-top: 10px;
+                padding-bottom: 15px;
+            }
+            .spl{
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+                padding-bottom: 15px;
+            }
+            .c1{
+                padding-bottom:15px ;
+                font-weight: bold;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+            .amt{
+                padding-bottom: 15px;
+                font-weight: bold;
+            }
+           
+            .bt1{
+                height: 40px;
+                width: 100px;
+                border-radius: 10px;
+                color: rgb(255, 255, 255);
+                background-color: transparent;
+                border: solid rgb(255, 149, 0);
+                cursor: pointer;
+                font-weight: bold;
+            }
+             .bt1:hover{
+                transform: scale(1.1);
+                background-color: transparent;
+                border:solid #fff700;
+            }
+            .stat{
+                padding-top: 15px;
+                padding-bottom: 15px;
+                margin: 50px 30px 20px 20px;
+                background-color: #b1b1b1e0;
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .stat img{
+                height: 100px;
+                width: 100px;
+                border-radius: 10px;
+                box-shadow: 0px 5px 8px 1px;
+
+            }
+            .rvw{
+                text-align: center;
+                font-weight: bold;
+                font-size: 25px;
+                color: rgb(0, 13, 39);
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+             .grid{
+                padding-top: 50px;
+                padding-left: 150px;
+                padding-bottom: 50px;
+                display: grid;
+                justify-content: space-around;
+                align-items: center;
+                grid-template-columns: 3fr 3fr 3fr 3fr 3fr;
+                grid-template-rows: 3fr 3fr ;
+                gap: 80px;
+                           
+                
+            }
+            .grid img{
+                display: flex;
+                border-radius: 10px;
+                box-shadow: 0px 5px 8px 1px;
+                height: 250px;
+                width: 250px;
+                transition: 1.5s ease;
+                
+                
+            }
+            .grid img:hover{
+                transform: scale(1.1);
+            }
+            
+            .D1{
+                 grid-column: 1/2;
+                grid-row: 1/2;
+                
+                
+            }
+           
+            .D2{
+                 grid-column: 2/3;
+                grid-row: 1/2;
+            }
+            .D3{
+                 grid-column: 3/4;
+                grid-row: 1/2;
+            }
+            .D4{
+                 grid-column: 4/5;
+                grid-row: 1/2;
+            }
+            .D5{
+                 grid-column: 1/2;
+                grid-row: 2/3;
+            }
+            .D6{
+                 grid-column: 2/3;
+                grid-row: 2/3;
+            }
+            .D7{
+                 grid-column: 3/4;
+                grid-row: 2/3;
+            }
+            .D8{
+                 grid-column: 4/5;
+                grid-row: 2/3;
+            }
+            .popd{
+                text-align: center;
+                font-size: 40px;
+                
+            }
+           .ctr{
+            padding-top: 20px;
+            text-align: center;
+           }
+           .br{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            display: flex;
+            text-align: center;
+            justify-content: space-evenly;
+            background-color: rgba(32, 31, 31, 0.914);
+            color: white;
+            font-size: 50px;
+           }
+           .table{
+            float: right;
+            border-left: solid yellow ;
+           }
+           .map iframe{
+            height: 250px;
+            width: 250px;
+            border-radius: 10px;
+           }
+           .add{
+            font-size: 20px;
+            color: #ffa600;
+            padding-left:30px ;
+            padding-right: 30px;
+            padding-top: 30px;
+            width: 500px;
+            border-left: solid #ffd900;
+           }
+           .table th{
+           padding-left: 250px;
+            font-size: 25px;
+            color: rgb(255, 115, 0);
+           }
+           .table td{
+            text-align: center;
+            font-size: 20px;
+            gap: 20%;
+            color: beige;
+            padding-top: 20px;
+
+           }
+           .limg{
+            margin-left: 20px;  
+            padding-top: 15px; ;
+           }
+            .limg img{
+               
+                height: 40px;
+                width: 50px;
+                align-items: center;
+                padding-right: 10px;
+                cursor: pointer;
+            }
+
+
+        
+        </style>
+    </head>
+    <body>
+        <div class="container">
+
+            <div class="head">
+               <nav> 
+                    <div class="limg"><img src="https://www.pngall.com/wp-content/uploads/2016/06/Phoenix.png"></div>
+                  
+                 <div class="logo"><p>QUICK TRVL</p></div>
+                 <div class="anch">
+                   <a href="index.html">Home</a>
+                   <a href="travelabout.html">About</a>
+                   <a href="#">Service</a>
+                   <a href="Contact.html">Contact</a>
+                   <span></span>
+                 </div>
+                   
+               </nav>
+            </div>
+            
+            <div class="content">
+
+                <div class="card">
+                   <div class="img1"><img src="asset/t5.jpg" alt="Norway img"></div>
+                  <div class="content1">
+                     <div class="h2"><h2>NORWAY</h2></div>
+                     <div class="spl">Spl: Northern Lights</div>
+                     <div class="c1">
+                        6N/7D
+                     </div>
+                     <div class="amt">Rs.35000/-per adult</div>
+                     <button class="bt1">Book Now</button>
+                    
+                    </div>
+                </div>   
+                <div class="card">
+                   <div class="img1"><img src="asset/nd.jpg" alt="Norway img"></div>
+                  <div class="content1">
+                     <div class="h2"><h2>Italy</h2></div>
+                     <div class="spl">Spl: Roman Forum</div>
+                     <div class="c1">
+                        4N/5D
+                     </div>
+                     <div class="amt">Rs.80000/- per adult</div>
+                     <button class="bt1">Book Now</button>
+                    
+                    </div>
+                </div>   
+                <div class="card">
+                   <div class="img1"><img src="asset/uk.jpg" alt="Norway img"></div>
+                  <div class="content1">
+                     <div class="h2"><h2>London</h2></div>
+                     <div class="spl">Spl: London Eye</div>
+                     <div class="c1">
+                        6N/7D
+                     </div>
+                     <div class="amt">Rs.35000/-per adult</div>
+                     <button class="bt1">Book Now</button>
+                    
+                    </div>
+                </div>   
+                <div class="card">
+                   <div class="img1"><img src="asset/t4.jpg" alt="Norway img"></div>
+                  <div class="content1">
+                     <div class="h2"><h2>Venice</h2></div>
+                     <div class="spl">Spl: Ponte Di Rialto</div>
+                     <div class="c1">
+                        3N/4D
+                     </div>
+                     <div class="amt">Rs.70000/-per adult</div>
+                     <button class="bt1">Book Now</button>
+                    
+                    </div>
+                </div>   
+            </div>
+            <div class="stat">
+                <img src="asset/adv.jpeg" alt="reviewers img">
+                <div class="rvw">"Quick Trvl made my first international trip(Dubai) not just memorable but stress-free and delightful. Their professionalism, coupled with a personal touch, deserves high praise."   -Arun Babu</div>
+
+            </div>
+            <div >
+                <h2 class="popd">Popular Destinations</h2>
+                <div class="grid">
+                    <div class="D1">
+                        <div class="mg">
+                        <img src="asset/thai.jpg" alt="china">
+                        <div class="ch">
+                        <h3 class="ctr">Thailand</h3>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="D2"><img src="asset/bali.jpg" alt="china"><h3 class="ctr">Indonesia</h3></div>
+                    <div class="D3"><img src="asset/sing.jpg" alt="china"><h3 class="ctr">Singapore</h3></div>
+                    <div class="D4"><img src="asset/japan.jpeg" alt="china"><h3 class="ctr">Japan</h3></div>
+                    <div class="D5"><img src="asset/hk.jpg" alt="china"><h3 class="ctr">Hongkong</h3></div>
+                    <div class="D6"><img src="asset/scot.jpg" alt="china"><h3 class="ctr">Scotland</h3></div>
+                    <div class="D7"><img src="asset/china.webp" alt="china"><h3 class="ctr">China</h3></div>
+                    <div class="D8"><img src="asset/dub.jpg" alt="china"><h3 class="ctr">Dubai</h3></div>
+                    
+                </div>
+            </div>
+            <div class="br">
+                
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.0091849710684!2d78.09597607503032!3d9.933192490168835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c500453beca7%3A0xd784f008baff58!2sScopetech%20Software%20Solution!5e0!3m2!1sen!2sin!4v1762146520780!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="add">
+                    <p>Address:</p>
+                    <p>Quick TRVL</p>
+                    <p>Sector 7, Xyz street, Madurai</p>
+                </div>
+                <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>OUR BRANCHES</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>Madurai</td>
+                        <td>Chennai</td>
+                        </tr>
+                        <tr>
+                        <td>Coimbatore</td>
+                        <td>salem</td>
+                        </tr>
+                        <tr>
+                        <td>Trichy</td>
+                        <td>Tirunelveli</td>
+                        </tr>
+                        <tr>
+                        <td>Banglore</td>
+                        <td>Mumbai</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+                </div>
+            </div>
+
+        </div>
+    </body>
+</html>

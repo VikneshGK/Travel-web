@@ -1,0 +1,258 @@
+<html>
+    <head>
+        <title>Contact</title>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+         <Style>
+             *{
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                text-decoration: none;
+                border: none;
+                outline: none;
+                scroll-behavior: smooth;
+            }
+            .container{
+                background: rgba(0, 0, 0, 0.57)url(asset/gl2.jpg);
+                background-blend-mode: darken;   
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+            }
+            .content{
+                display: flex;
+                padding: 50px 0 300px 250px;
+                gap: 5%;
+            }
+            :root{
+                --bg1: rgb(255, 242, 0);
+                --bg2:rgba(24, 24, 24, 0.842);
+                --bg3: rgb(255, 183, 0);
+            }
+           
+            .logo{
+                margin-left: 10px;  
+                padding-top: 15px;          
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+                font-size: 22px;
+                color: var(--bg3);
+                cursor: pointer;
+                transition: 0.5s ease;
+            }
+            .logo:hover{
+                transform: scale(1.1);
+            }
+            .limg{
+            margin-left: 20px;  
+            padding-top: 15px; ;
+           }
+            .limg img{
+                height: 40px;
+                width: 50px;
+                align-items: center;
+                padding-right: 10px;
+            }
+            .head {
+                width: 100%;
+                height: 60px;
+                
+                background-color: rgba(68, 68, 68, 0.753);
+            }
+            .head nav{
+                position: relative;
+                height: 50px;                
+                display: flex;
+                              
+
+            }  
+            .anch a{
+                padding-left: 50px;
+               
+                
+            }
+            .anch { 
+                margin-left: 750px;
+                margin-top: 15px;
+            
+            text-align: center;
+            
+                
+            }         
+            .head nav a {
+               
+                font-size: 22px;
+                color: var(--bg2);
+                font-weight: bold;
+                position: relative;
+                z-index: 1;
+            }
+            .head nav span{
+                position: absolute;
+                background: rgba(254, 161, 1, 0.908);
+                right: 420px;
+                width: 70px;
+                height: 40px;
+                transition: 1s ease;
+                border-radius: 5px;
+
+            }
+            .head nav a:nth-child(1):hover~span {
+                right: 420;
+            }
+            .head nav a:nth-child(2):hover~span {
+                right: 310px;
+               
+            }
+             nav a:nth-child(3):hover~span {
+                right: 190px;
+                width: 80px;
+            }
+             nav a:nth-child(4):hover~span {
+                right: 60px;
+                width: 90px;
+            }
+
+            .table{
+                box-shadow: 0px 5px 8px 1px;
+                height: 200px;
+                width: 500px;
+                border: solid black;
+                display: flex;
+                justify-content: center;
+                border-radius: 10px;
+                background-color: rgba(166, 166, 166, 0.689) ;
+                
+            }
+            .name{
+                height: 30px;
+                border: solid black;
+                border-radius: 5px;
+            }
+            .place{
+                height: 30px;
+                border: solid black;
+                border-radius: 5px;
+            }
+            .email{
+                height: 30px;
+                border: solid black;
+                border-radius: 5px;
+            }
+            .mb{
+                height: 30px;
+                border: solid black;
+                border-radius: 5px;
+            }
+            .bt1{
+                height: 30px;
+                width: 80px;
+                border-radius: 5px;
+                background-color: rgb(0, 255, 136);
+                cursor: pointer;
+            }
+            .details{
+                border: solid black;
+                text-align: center;
+                height: 350px;
+                width: 500px;
+                border-radius: 5px;
+                padding-top: 80px;
+                box-shadow: 0px 5px 8px 1px;
+                background-color: rgba(135, 135, 135, 0.689) ;
+                
+            }
+            iframe{
+                box-shadow: 0px 5px 8px 1px;
+                height: 600px;
+                width: 500px;
+                border-radius: 5px;
+
+            }
+            .c2{
+                
+                display: flex;
+                flex-direction: column;
+                gap: 10%;
+            }
+            
+
+         </Style>
+
+    </head>
+    <body>
+        <div class="container">
+           
+            <div class="head">
+               <nav> 
+                    <div class="limg"><img src="https://www.pngall.com/wp-content/uploads/2016/06/Phoenix.png"></div>
+                  
+                 <div class="logo"><p>QUICK TRVL</p></div>
+                 <div class="anch">
+                   <a href="index.html" >Home</a>
+                   <a href="travelabout.html" >About</a>
+                   <a href="#" >Service</a>
+                   <a href="Contact.html">Contact</a>
+                   <span></span>
+                 </div>
+                   
+               </nav>
+            </div>
+            <div class="content">
+                <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.0091849710684!2d78.09597607503032!3d9.933192490168835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c500453beca7%3A0xd784f008baff58!2sScopetech%20Software%20Solution!5e0!3m2!1sen!2sin!4v1762146520780!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="c2">
+            <div class="table">
+                <table>
+                    <thead>
+                        <th>Get Connect With Us</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Name:</td>
+                            <td><input class="name" type="text" placeholder="Your Name"></td>
+                        </tr>
+                        <tr>
+                            <td>Email ID:</td>
+                            <td><input class="email" type="email" placeholder="mail id"></td>
+                        </tr>
+                         <tr>
+                            <td>Mobile.No:</td>
+                            <td><input class="Mb" type="number" placeholder="9874512302"></td>
+                        </tr>
+                         <tr>
+                            <td>Place to visit:</td>
+                            <td><input class="place" type="text" placeholder="Germany"></td>
+                        </tr>
+                        <tr>
+                            <td><input class="bt1" type="submit" ></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="details">
+                <div class="h8"><h2>Our Details</h2></div>
+                <div class="loc">
+                   <div> <i class="fas fa-map-marker-alt"></i></div>
+                    <p class="title">Head Office</p>
+                    <div><p class="add">Sector 7, xyz Street, Madurai</p></div>
+                </div>
+                <div class="loc">
+                   <i class="fas fa-phone"></i>
+                    <p class="title">Call Us</p>
+                    <div><p class="add">+919874512304</p></div>
+                </div>
+                <div class="loc">
+                    <i class="fas fa-envelope"></i>
+                    <p class="title">Email Us</p>
+                    <div><p class="add">xyz@gmail.com</p></div>
+                </div>
+
+            </div>
+            </div>
+            
+            </div>
+        </div>
+    </body>

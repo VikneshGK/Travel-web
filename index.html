@@ -1,0 +1,170 @@
+<html>
+    <head>
+        <title>TOURISM WEBPAGE</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <style>
+            *{
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                text-decoration: none;
+                border: none;
+                outline: none;
+                scroll-behavior: smooth;
+            }
+            body{
+                background-image: url(asset/b2.jpeg);
+                
+                background-position: center;
+                background-size: cover;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                backdrop-filter: blur(3px);
+
+            }
+            :root{
+                --bg1: rgb(12, 57, 81);
+                --bg2:rgba(62, 60, 60, 0.842);
+                --bg3: rgb(166, 255, 0);
+            }
+            #glass{
+                height: 520px;
+                width: 930px;
+                box-shadow: 0 0 8px rgba(255, 255, 255, 0.845);
+                 background: rgba(0, 0, 0, 0)url(asset/b2.jpeg);
+                background-blend-mode: darken;;
+                background-position: center;
+                background-size: cover;
+                transition: 2s ease;
+            }
+            #glass:hover{
+                transform: scale(1.1);
+            }
+            #glass nav{
+                display: flex;
+                padding: 30px 8%;
+                background-color: rgba(178, 183, 188, 0.597);
+            }
+            .logo{
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+                font-size: 22px;
+                color: var(--bg1);
+                cursor: pointer;
+                transition: 0.5s ease;
+            }
+            .logo:hover{
+                transform: scale(1.1);
+            }
+            #glass nav ul{
+                flex: 1;
+                text-align: right;
+            }
+            #glass nav ul li{
+                list-style: none;
+                display: inline-block;
+                margin: 0 20px;
+                transition: 0.1s ease-out;
+            }
+            #glass nav ul li:hover{
+                border-bottom: 5px solid #ff7b00;
+            }
+
+            #glass nav ul li a{
+                font-size: 22px;
+                color: var(--bg2);
+                font-weight: bold;
+            }
+            div h2{
+                
+                color: rgba(222, 222, 222, 0.915);
+                text-align: left;
+                margin: 70px 60px -25px ;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+                font-size: 35px;
+                initial-letter: 1;
+                padding-bottom: 25px;
+
+            }
+            div h1{
+                
+                margin: 0 110px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 60px;
+                letter-spacing: 10px;
+                color: #000000ce;
+                transition: 1.5s ease;
+                
+            }
+            div h1:hover{
+                transform: scale(1.2);
+            }
+            .icons i{
+                color: #fff;
+            }
+            .icons{ 
+                display: flex;
+                margin-top: 100px;
+                margin-right: 50px;
+
+            }
+            .icons ul{
+                flex: 1;
+                text-align: right;
+            }
+            .icons ul li{
+                list-style: none;
+                display: inline-block;
+                margin: 15px;
+                padding: 10px;
+            }
+            .icons ul li  i{
+                font-size: 20px;
+                cursor: pointer;
+                transition: 0.1s all;
+            }
+            .icons ul li i:hover{
+                color: aqua;
+            }
+             .limg img{
+                height: 40px;
+                width: 50px;
+                align-items: center;
+                padding-right: 10px;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <div id="glass">
+            <nav>
+                <div class="limg"><img src="https://www.pngall.com/wp-content/uploads/2016/06/Phoenix.png"></div>
+               <div class="logo"><p>QUICK TRVL</p></div>
+               <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="travelabout.html" >About</a></li>
+                <li><a href="service.html" >Service</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+               </ul>
+            </nav> 
+            <div>
+                <h2>"Wanna Find Essence of LIFE"</h2>
+                <h1>Join WithUs....</h1>
+            </div>  
+            <div class="icons">
+              <ul>
+                <li><i class="fa-brands fa-facebook-f"></i></li>
+                <li><i class="fa-brands fa-twitter"></i></li>
+                <li><i class="fa-brands fa-instagram"></i></li>
+                <li><i class="fa-brands fa-youtube"></i></li>
+              </ul>
+            </div>
+        </div>
+
+        
+    </body>
+</html>
